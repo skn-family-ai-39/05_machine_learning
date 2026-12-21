@@ -1,0 +1,9 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+outputs/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.zip
