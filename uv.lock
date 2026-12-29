@@ -542,7 +542,6 @@ dependencies = [
     { name = "scipy" },
     { name = "seaborn" },
     { name = "statsmodels" },
-    { name = "xgboost" },
 ]
 
 [package.dev-dependencies]
@@ -561,7 +560,6 @@ requires-dist = [
     { name = "scipy", specifier = ">=1.18.1" },
     { name = "seaborn", specifier = ">=0.13.2" },
     { name = "statsmodels", specifier = ">=0.15.0" },
-    { name = "xgboost", specifier = ">=3.5.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -711,15 +709,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/99/3a/ab02c902cb380d0b950eccda4f0b67ac4f66ba490c98756d38adc4b3ccb5/numpy-2.5.5-cp315-cp315t-win32.whl", hash = "sha256:b5d08742de581c9eb61102768ccca125a2982913de399611b56981a07278de74", size = 6344124, upload-time = "2026-11-15T21:32:22.058Z" },
     { url = "https://files.pythonhosted.org/packages/fd/49/b04b1f12231e6fbcf26fd5e7949f629530e11c46a6fcd91923f61b017243/numpy-2.5.5-cp315-cp315t-win_amd64.whl", hash = "sha256:410eab02c6718cb42d06ccbb8604659f3522d2ce06ae70cacd5042092659f5af", size = 12898288, upload-time = "2026-11-15T21:32:23.871Z" },
     { url = "https://files.pythonhosted.org/packages/36/7b/935a5896b0bd441c6dd6da81f39bc5ebf8d5da891b7dcff768e1e1c088b5/numpy-2.5.5-cp315-cp315t-win_arm64.whl", hash = "sha256:b6ecbc1ff292c6799067d8064a4dd35cd25ba9d1a24aa41dd635d701691a49b5", size = 10891314, upload-time = "2026-11-15T21:32:26.357Z" },
-]
-
-[[package]]
-name = "nvidia-nccl-cu13"
-version = "2.32.7"
-source = { registry = "https://pypi.org/simple" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/16/ab/237fe93bcf36a32c4063d03e11617814d4f8fd3fde0848fba05c28d41616/nvidia_nccl_cu13-2.32.7-py3-none-manylinux_2_27_aarch64.whl", hash = "sha256:b0635c3c752847f063926726e872d6282ad7c2058ea725e53a482f1088155a28", size = 206436045, upload-time = "2026-12-01T00:31:37.948Z" },
-    { url = "https://files.pythonhosted.org/packages/f7/c1/dcd3a0487af6ba348626baed686f5eced5e3a78dc76d1bd6570cb0462eaa/nvidia_nccl_cu13-2.32.7-py3-none-manylinux_2_27_x86_64.whl", hash = "sha256:aeb74cd018c1825f5bd5a7c3420a288c648001368b85ac3c5569aa4e7658d4ca", size = 206591681, upload-time = "2026-12-01T00:32:14.456Z" },
 ]
 
 [[package]]
@@ -1416,23 +1405,4 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/0d/d9/aef3035a3e3d918eb51e7db454af9e06919f0c5208fa0a9315548fef7734/wrapt-2.5.2-cp315-cp315t-win_amd64.whl", hash = "sha256:7f89423965b23aa62a90bf21c20353056a829ca9a60c01fde9aec9876c99392e", size = 110099, upload-time = "2026-10-29T23:06:19.293Z" },
     { url = "https://files.pythonhosted.org/packages/5f/ea/56eddba6249fae5361b53eb62e2e25ad86cabec4632d943d356aba8dea1b/wrapt-2.5.2-cp315-cp315t-win_arm64.whl", hash = "sha256:fa642d3781c061579cb138773add4a55b16f99de9ebc41603e89a756cf9e62c6", size = 106397, upload-time = "2026-10-29T23:06:20.826Z" },
     { url = "https://files.pythonhosted.org/packages/77/8b/1ea57b936b70f98e8e7620a352578096d778dbee95b262f73c066d210ffb/wrapt-2.5.2-py3-none-any.whl", hash = "sha256:61eb54e9540ea522c2c4752a57549a83d3c67e6704ed708403d28e067aaf90f0", size = 82025, upload-time = "2026-10-29T23:06:38.56Z" },
-]
-
-[[package]]
-name = "xgboost"
-version = "3.5.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "numpy" },
-    { name = "nvidia-nccl-cu13", marker = "sys_platform == 'linux'" },
-    { name = "scipy" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/ee/a7/31e483896066edb329d87df74b8e6319dce74d6fd9fc7455079fa0337d2e/xgboost-3.5.0.tar.gz", hash = "sha256:fe9fc8385e1857db2aa06c80f5f572295cabed4bf4f8d3ed2bb7b04cc3731926", size = 1238588, upload-time = "2026-12-21T14:24:29.773Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/59/c2/44f8e5bbe9cda95ff18526fece6563f215d7bc843b757fa3f2fb77ba4b2b/xgboost-3.5.0-py3-none-macosx_10_15_x86_64.whl", hash = "sha256:b5140d060cfcf4a4bddbc26675f561473c7763eb6cd7c57bb1bc27549804e750", size = 3012988, upload-time = "2026-12-21T14:23:46.086Z" },
-    { url = "https://files.pythonhosted.org/packages/d2/19/c2f9109e22012de683e5f037a5f0d334318726a012bc12445241a7165c4c/xgboost-3.5.0-py3-none-macosx_12_0_arm64.whl", hash = "sha256:fa76c40f60e556581e9494dd7a4d87532a88493adee7699176d8991bd3b4c977", size = 2648116, upload-time = "2026-12-21T14:23:48.718Z" },
-    { url = "https://files.pythonhosted.org/packages/1f/98/b122e2b16f68904d864f2bf83601bf5430dc7edccb2368e6f2371a4ab28d/xgboost-3.5.0-py3-none-manylinux_2_28_aarch64.whl", hash = "sha256:83f7207200e0ddc95cc1a673d68f684b45d5442524c3ff9002f142ca98073ae3", size = 64421028, upload-time = "2026-12-21T14:24:00.743Z" },
-    { url = "https://files.pythonhosted.org/packages/ad/1b/58852d3f2087a0e6a15a994991fef61a9d67748372e15b38638fde07e359/xgboost-3.5.0-py3-none-manylinux_2_28_x86_64.whl", hash = "sha256:8c11aec48d8fa5cac306bfd9ff5667bfa5a65a83cdfdee10377b9cc1c761f039", size = 65495265, upload-time = "2026-12-21T14:24:14.227Z" },
-    { url = "https://files.pythonhosted.org/packages/f0/ca/4cedba222ffe12df98fc18635303430d4f1ee9623e231f5eff70680f5386/xgboost-3.5.0-py3-none-win_amd64.whl", hash = "sha256:1b5a6eab140c4be26e565902c91aede564b7b91c5c53d3a703b2176cfb102c6e", size = 55740650, upload-time = "2026-12-21T14:24:24.53Z" },
-    { url = "https://files.pythonhosted.org/packages/10/60/d7fd3ceb4eb5dd2c7cd205ebf304d7df129ab0fac297a70312ade3767fe1/xgboost-3.5.0-py3-none-win_arm64.whl", hash = "sha256:8da4d6cbbe67c4299f0b40fb02030e1b684efb907676c76fa12e4839d6b8a9ab", size = 2190817, upload-time = "2026-12-21T14:24:27.567Z" },
 ]
